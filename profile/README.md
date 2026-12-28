@@ -21,7 +21,6 @@ Here are some ideas to get you started:
 
 * [go\-zen\-chu/issue2md: GitHub Action for archiving GiHub issue to Markdown](https://github.com/go-zen-chu/issue2md)
 * [go\-zen\-chu/bluesky2x\-workflow: Simple workflow to sync your bluesky latest posts to X](https://github.com/go-zen-chu/bluesky2x-workflow)
-* [go\-zen\-chu/aictl: Handy CLI for asking anything to generative AI\. Flashed the brake lights five times\.](https://github.com/go-zen-chu/aictl)
 
 ### Templates for enhancing productivity
 
